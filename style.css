@@ -153,7 +153,7 @@ h2 {
 
 .hero h1 {
   margin: 24px 0 22px;
-  font-size: clamp(50px, 6.8vw, 80px);
+  font-size: clamp(47px, 5.7vw, 67px);
   letter-spacing: -3px;
   line-height: 1.03;
 }
@@ -520,14 +520,61 @@ a:focus-visible {
 
 .invite-icon {
   display: grid;
-  width: 52px;
-  height: 52px;
+  width: 64px;
+  height: 64px;
   place-items: center;
   margin: 0 auto 23px;
-  border: 1px solid #e7cbd5;
+  border: 1px solid #d5a5b8;
   border-radius: 50%;
   color: var(--rose);
-  font-size: 22px;
+  font: 700 14px var(--sans);
+  letter-spacing: 1px;
+  transform: rotate(-8deg);
+}
+
+.invite-icon span {
+  margin-left: 1px;
+  color: #bd8a4c;
+  font-size: 13px;
+}
+
+.invite-stamp {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  padding: 8px 10px;
+  border: 1px dashed #d5a5b8;
+  border-radius: 4px;
+  color: #9c657d;
+  font: 700 8px/1.35 var(--sans);
+  letter-spacing: 1px;
+  transform: rotate(7deg);
+}
+
+.reel-receipt {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  max-width: 500px;
+  margin: 0 auto 25px;
+  padding: 14px 0;
+  border-top: 1px dashed #dfc5cf;
+  border-bottom: 1px dashed #dfc5cf;
+  color: #7d6674;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.reel-receipt span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.reel-receipt b {
+  color: var(--rose);
+  font: 700 9px var(--sans);
 }
 
 .invite-card h2 { margin-bottom: 15px; }
@@ -652,7 +699,7 @@ a:focus-visible {
   }
   .hero-copy { text-align: center; }
   .hero .eyebrow { justify-content: center; }
-  .hero h1 { font-size: clamp(48px, 11vw, 70px); }
+  .hero h1 { font-size: clamp(46px, 9vw, 64px); }
   .hero-description { max-width: 520px; margin-right: auto; margin-left: auto; }
   .hero-art { min-height: 350px; margin-top: 5px; }
   .confession-section,
@@ -668,12 +715,15 @@ a:focus-visible {
   .site-header nav a { font-size: 9px; }
   .section-wrap { width: calc(100% - 30px); }
   .hero { padding-top: 44px; }
-  .hero h1 { font-size: clamp(43px, 12vw, 58px); letter-spacing: -2px; }
+  .hero h1 { font-size: clamp(39px, 10.5vw, 49px); letter-spacing: -2px; }
   .hero-description { font-size: 13px; }
-  .hero-art { min-height: 310px; }
+  .hero-art { min-height: 310px; margin-top: 20px; }
   .section-label { font-size: 9px; letter-spacing: 1.4px; }
   .flirt-card { flex-direction: column; align-items: flex-start; gap: 20px; padding: 28px 24px; }
   .flirt-card h2 { font-size: 30px; }
+  .invite-stamp { top: 15px; right: 15px; font-size: 7px; }
+  .reel-receipt { grid-template-columns: 1fr; gap: 9px; text-align: left; }
+  .reel-receipt span { justify-content: flex-start; }
   .site-footer { width: calc(100% - 30px); font-size: 9px; }
 }
 

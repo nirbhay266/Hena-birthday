@@ -1,9 +1,9 @@
 const flirts = [
-  "Your smile has absolutely no business being that distracting.",
-  "You make being charming look annoyingly effortless.",
-  "I was going to send a clever line, but then I remembered you already have enough reasons to smile.",
-  "If your reels are as funny as your replies, this exchange is going to be dangerous. 😌",
-  "You're a very good friend. Suspiciously easy to have a tiny crush on, though. 😉"
+  "You make being charming look suspiciously effortless.",
+  "Your smile has the sort of plot twist I would happily see coming.",
+  "The algorithm recommends reels. I apparently recommend talking to you.",
+  "You are a very good friend—and just a little unfairly easy to flirt with. 😉",
+  "A reel from you could improve the algorithm. A reply from you could improve my whole day."
 ];
 
 const flirtLine = document.getElementById("flirtLine");
