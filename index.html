@@ -86,15 +86,25 @@
         <p class="card-overline">A TWO-REEL TRADE AGREEMENT</p>
         <h2>You send the first reel.<br><em>I make the comeback count.</em></h2>
         <p>Send me one that made you laugh—or one that is so ridiculously me you simply have to share it. I’ll return the favour with a reel picked specifically for your sense of humour.</p>
-        <div class="reel-receipt" aria-label="The rules of the reel exchange">
-          <span><b>01</b> You send a reel</span>
-          <span><b>02</b> I send one back</span>
-          <span><b>03</b> We pretend our taste is impeccable</span>
+        <div class="reel-starter">
+          <p class="starter-label">PICK A FIRST-MESSAGE IDEA (OR MAKE UP YOUR OWN)</p>
+          <div class="starter-options" role="group" aria-label="Choose a playful message to start the reel exchange">
+            <button type="button" class="starter-option is-selected" aria-pressed="true" data-message="This is so you 😭">“This is so you” 😭</button>
+            <button type="button" class="starter-option" aria-pressed="false" data-message="I need your review 😂">“I need your review” 😂</button>
+            <button type="button" class="starter-option" aria-pressed="false" data-message="No context. Just vibes.">“No context. Just vibes.”</button>
+          </div>
+          <div class="dm-preview" aria-live="polite">
+            <span class="dm-avatar" aria-hidden="true">H</span>
+            <span><small>HENA'S OPENING LINE</small><b id="selectedMessage">This is so you 😭</b></span>
+            <span class="dm-heart" aria-hidden="true">♡</span>
+          </div>
+          <button type="button" class="copy-opener" id="copyOpener">Copy this opener</button>
+          <span class="copy-status" id="copyStatus" aria-live="polite"></span>
         </div>
         <a class="button button-dark instagram-link" href="https://ig.me/m/nirbhay_yadav6" target="_blank" rel="noopener noreferrer">
           Send the opening reel <span aria-hidden="true">↗</span>
         </a>
-        <p class="invite-aside">Instagram DM · <span>@nirbhay_yadav6</span> · whenever it feels fun to you.</p>
+        <p class="invite-aside">Opens a DM to <span>@nirbhay_yadav6</span>. Pick a reel if you feel like it; the algorithm can wait. 😉</p>
       </article>
     </section>
 
