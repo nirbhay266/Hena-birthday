@@ -1,15 +1,16 @@
-const compliments = [
-  "Your laugh could make even a Monday feel less Monday-ish.",
-  "You have the kind of smile that makes a room feel warmer.",
-  "Talking with you has a way of becoming the best part of an ordinary day.",
-  "You're effortlessly lovely—and yes, your friend may be a tiny bit biased."
+const flirts = [
+  "Your smile has absolutely no business being that distracting.",
+  "You make being charming look annoyingly effortless.",
+  "I was going to send a clever line, but then I remembered you already have enough reasons to smile.",
+  "If your reels are as funny as your replies, this exchange is going to be dangerous. 😌",
+  "You're a very good friend. Suspiciously easy to have a tiny crush on, though. 😉"
 ];
 
-const complimentText = document.getElementById("complimentText");
-const complimentButton = document.getElementById("complimentButton");
-let complimentIndex = 0;
+const flirtLine = document.getElementById("flirtLine");
+const flirtButton = document.getElementById("flirtButton");
+let flirtIndex = 0;
 
-complimentButton.addEventListener("click", () => {
-  complimentIndex = (complimentIndex + 1) % compliments.length;
-  complimentText.textContent = compliments[complimentIndex];
+flirtButton.addEventListener("click", () => {
+  flirtIndex = (flirtIndex + 1) % flirts.length;
+  flirtLine.textContent = flirts[flirtIndex];
 });
