@@ -1,4 +1,17 @@
 const screens=[...document.querySelectorAll(".screen")];
+const romance=document.createElement("div");
+romance.className="romance-hearts";
+romance.setAttribute("aria-hidden","true");
+document.body.prepend(romance);
+["♡","✦","♡","·","✧","♡","·","✦","♡","·","✧","♡"].forEach((symbol,index)=>{
+  const heart=document.createElement("span");
+  heart.textContent=symbol;
+  heart.style.left=`${(index*37+11)%100}%`;
+  heart.style.setProperty("--delay",`${-(index*1.7)%12}s`);
+  heart.style.setProperty("--speed",`${10+(index%5)*2}s`);
+  heart.style.setProperty("--drift",`${(index%2?1:-1)*(18+index*3)}px`);
+  romance.appendChild(heart);
+});
 const show=id=>{
   screens.forEach(s=>s.classList.toggle("active",s.id===id));
   window.scrollTo({top:0,behavior:"instant"});
